@@ -219,7 +219,6 @@ export default function App() {
           <a href={email}>Email</a>
           <a href="https://www.linkedin.com/in/krishnaprasad-kpk/">LinkedIn</a>
           <a href={github}>GitHub</a>
-          <a href="tel:+917510784658">+91 75107 84658</a>
         </div>
       </footer>
     </MotionConfig>
