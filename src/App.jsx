@@ -192,11 +192,11 @@ export default function App() {
           <dl>
             <div>
               <dt>GitHub Copilot</dt>
-              <dd>GitHub · Earned 16 Sep 2025</dd>
+              <dd>GitHub · Earned 16 Sep 2025 · <a href="https://learn.microsoft.com/api/credentials/share/en-in/KrishnaprasadK-6890/9831E737CDE9FCDD?sharingId=559C89CF8B6A9DC">View certificate ↗</a></dd>
             </div>
             <div>
               <dt>Microsoft Certified: Azure Cosmos DB AI Developer Associate</dt>
-              <dd>Microsoft · Earned 4 Sep 2024</dd>
+              <dd>Microsoft · Earned 4 Sep 2024 · <a href="https://learn.microsoft.com/api/credentials/share/en-in/KrishnaprasadK-6890/53E21415FE6E201B?sharingId=559C89CF8B6A9DC">View certificate ↗</a></dd>
             </div>
             <div>
               <dt>Programming, Data Structures and Algorithms Using Python</dt>
