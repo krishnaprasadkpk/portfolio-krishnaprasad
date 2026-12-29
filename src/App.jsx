@@ -187,6 +187,23 @@ export default function App() {
             ))}
           </dl>
         </section>
+        <section className="profile-section" id="certifications">
+          <h2>Certifications</h2>
+          <dl>
+            <div>
+              <dt>GitHub Copilot</dt>
+              <dd>GitHub · Earned 16 Sep 2025 · Expires 17 Sep 2027</dd>
+            </div>
+            <div>
+              <dt>Microsoft Certified: Azure Cosmos DB AI Developer Associate</dt>
+              <dd>Microsoft · Earned 4 Sep 2024 · Expires 5 Sep 2027</dd>
+            </div>
+            <div>
+              <dt>Programming, Data Structures and Algorithms Using Python</dt>
+              <dd>NPTEL · Jul–Sep 2023 · <a href="https://archive.nptel.ac.in/content/noc/NOC23/SEM2/Ecertificates/106/noc23-cs95/Course/NPTEL23CS95S4479019610068731.pdf">View certificate (PDF) ↗</a></dd>
+            </div>
+          </dl>
+        </section>
         <section className="profile-section">
           <h2>Education</h2>
           <div>

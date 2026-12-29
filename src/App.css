@@ -91,6 +91,9 @@ dl div { display: grid; grid-template-columns: 9rem 1fr; padding: 14px 0; border
 dl div:first-child { padding-top: 0 }
 dt { font-weight: 600 }
 dd { color: #b7bfcc }
+#certifications dl div { grid-template-columns: 1fr; gap: 4px }
+#certifications a { color: var(--accent) }
+#certifications a:hover { text-decoration: underline }
 footer { margin-top: 56px; border-top: var(--rule); flex-wrap: wrap }
 footer > a { font-size: 1.25rem; font-weight: 600 }
 footer div { flex-wrap: wrap }
