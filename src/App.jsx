@@ -139,7 +139,7 @@ export default function App() {
       <main>
         <Hero />
         <section id="work">
-          <h2>Projects <small>({String(projects.length).padStart(2, '0')})</small></h2>
+          <h2>Projects</h2>
           <div className="projects">
             {projects.map(project => <Project key={project.name} project={project} />)}
           </div>
