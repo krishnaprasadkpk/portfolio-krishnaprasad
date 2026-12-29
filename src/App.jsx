@@ -46,6 +46,7 @@ const skills = [
   ['Frontend', 'React, Next.js, HTML5, CSS3'],
   ['Databases', 'MongoDB, MySQL, PostgreSQL'],
   ['Cloud & DevOps', 'Azure, Azure AI Agent Foundry, Docker, Git, CI/CD pipelines'],
+  ['AI Tools', 'GitHub Copilot, Claude Code, Google Antigravity'],
 ]
 
 function usePointerShift(distance) {
