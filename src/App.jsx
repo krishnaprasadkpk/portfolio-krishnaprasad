@@ -192,11 +192,11 @@ export default function App() {
           <dl>
             <div>
               <dt>GitHub Copilot</dt>
-              <dd>GitHub · Earned 16 Sep 2025 · Expires 17 Sep 2027</dd>
+              <dd>GitHub · Earned 16 Sep 2025</dd>
             </div>
             <div>
               <dt>Microsoft Certified: Azure Cosmos DB AI Developer Associate</dt>
-              <dd>Microsoft · Earned 4 Sep 2024 · Expires 5 Sep 2027</dd>
+              <dd>Microsoft · Earned 4 Sep 2024</dd>
             </div>
             <div>
               <dt>Programming, Data Structures and Algorithms Using Python</dt>
